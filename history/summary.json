@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 517,
-    "timeDay": 512,
-    "timeWeek": 447,
-    "timeMonth": 422,
-    "timeYear": 517,
+    "time": 515,
+    "timeDay": 313,
+    "timeWeek": 442,
+    "timeMonth": 420,
+    "timeYear": 515,
     "dailyMinutesDown": {
       "2026-07-30": 37,
       "2026-09-01": 88,
@@ -32,11 +32,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 611,
-    "timeDay": 623,
-    "timeWeek": 531,
-    "timeMonth": 499,
-    "timeYear": 611,
+    "time": 610,
+    "timeDay": 418,
+    "timeWeek": 536,
+    "timeMonth": 497,
+    "timeYear": 610,
     "dailyMinutesDown": {
       "2026-11-15": 22
     }
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 592,
-    "timeDay": 591,
-    "timeWeek": 441,
-    "timeMonth": 406,
-    "timeYear": 592,
+    "time": 590,
+    "timeDay": 303,
+    "timeWeek": 434,
+    "timeMonth": 404,
+    "timeYear": 590,
     "dailyMinutesDown": {
       "2026-11-15": 21
     }
@@ -72,11 +72,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 234,
-    "timeDay": 190,
-    "timeWeek": 203,
-    "timeMonth": 197,
-    "timeYear": 234,
+    "time": 235,
+    "timeDay": 294,
+    "timeWeek": 214,
+    "timeMonth": 200,
+    "timeYear": 235,
     "dailyMinutesDown": {}
   },
   {
@@ -85,16 +85,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/openfret.com.ico",
     "slug": "open-fret-health",
     "status": "up",
-    "uptime": "99.79%",
+    "uptime": "99.80%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.79%",
-    "time": 553,
-    "timeDay": 572,
-    "timeWeek": 423,
-    "timeMonth": 386,
-    "timeYear": 553,
+    "uptimeYear": "99.80%",
+    "time": 552,
+    "timeDay": 297,
+    "timeWeek": 438,
+    "timeMonth": 383,
+    "timeYear": 552,
     "dailyMinutesDown": {
       "2026-11-15": 448
     }
@@ -110,11 +110,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 1724,
-    "timeDay": 1652,
-    "timeWeek": 1518,
-    "timeMonth": 1585,
-    "timeYear": 1724,
+    "time": 1722,
+    "timeDay": 1487,
+    "timeWeek": 1548,
+    "timeMonth": 1590,
+    "timeYear": 1722,
     "dailyMinutesDown": {
       "2026-11-15": 19
     }
@@ -131,8 +131,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 223,
-    "timeDay": 206,
-    "timeWeek": 207,
+    "timeDay": 153,
+    "timeWeek": 204,
     "timeMonth": 210,
     "timeYear": 223,
     "dailyMinutesDown": {}
@@ -148,11 +148,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 546,
-    "timeDay": 502,
-    "timeWeek": 470,
-    "timeMonth": 425,
-    "timeYear": 546,
+    "time": 544,
+    "timeDay": 255,
+    "timeWeek": 451,
+    "timeMonth": 423,
+    "timeYear": 544,
     "dailyMinutesDown": {}
   }
 ]
